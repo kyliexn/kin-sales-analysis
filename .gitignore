@@ -11,3 +11,11 @@ data/*.xlsx
 .DS_Store
 .vscode/
 .idea/
+
+# Generated demo and local-only analysis files
+demo_results*/
+local_outputs/
+local_charts/
+data/*.csv
+data/*.xls
+data/*.xlsm
